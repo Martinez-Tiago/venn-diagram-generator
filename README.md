@@ -2,6 +2,9 @@
 
 Un generador interactivo de Diagramas de Venn para 2 y 3 conjuntos que evalúa expresiones lógicas en tiempo real y sombrea las regiones correspondientes utilizando el elemento `<canvas>` de HTML5.
 
+## Prúebalo aquí:
+https://martinez-tiago.github.io/venn-diagram-generator/
+
 ## 💡 La Historia del Proyecto (El Desafío)
 
 Este proyecto nació a raíz de un debate académico con una profesora sobre la resolución de un ejercicio de teoría de conjuntos. Para demostrar la validez de la solución de forma inapelable, decidí programar una herramienta visual que calculara los diagramas mediante pura lógica binaria.
