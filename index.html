@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Diagramas de Venn</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="container">
+      <h1>Generador de Diagramas de Venn</h1>
+      <p>Crea una expresión lógica usando los botones para ver el resultado:</p>
+
+      <div class="formula-display" id="formulaText">Vacío (Selecciona una opción)</div>
+
+      <div class="controls">
+        <button class="btn btn-set" data-val="A">A</button>
+        <button class="btn btn-set" data-val="B">B</button>
+        <button class="btn btn-set" data-val="C">C</button>
+        <button class="btn btn-op" data-val="&&">∩ (Intersección)</button>
+        <button class="btn btn-op" data-val="||">∪ (Unión)</button>
+        <button class="btn btn-op" data-val="-">- (Diferencia)</button>
+        <button class="btn btn-op" data-val="!">~ (Complemento)</button>
+        <button class="btn btn-paren" data-val="(">(</button>
+        <button class="btn btn-paren" data-val=")">)</button>
+        <button class="btn btn-clear" id="clearBtn">Limpiar</button>
+      </div>
+
+      <canvas id="vennCanvas" width="500" height="400"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
